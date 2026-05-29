@@ -275,7 +275,3 @@ academic_assistant/
 ├── critique/             # Peer review + citation/claim validation
 └── export/               # LaTeX generation + PDF compilation + reference formatting
 ```
-
-## License
-
-MIT
